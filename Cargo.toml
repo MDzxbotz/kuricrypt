@@ -1,5 +1,5 @@
 [package]
-name = "kuricrypt"
+name = "tgcrypto"
 version = "0.1.2"
 edition = "2021"
 description = "Rust-based Telegram cryptography extension for Python"
