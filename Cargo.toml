@@ -5,7 +5,7 @@ edition = "2021"
 description = "Rust-based Telegram cryptography extension for Python"
 
 [lib]
-name = "kuricrypt"
+name = "tgcrypto"
 crate-type = ["cdylib"]
 
 [dependencies]
