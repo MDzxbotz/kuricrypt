@@ -566,7 +566,7 @@ fn cbc256_decrypt(
 
 // Raw access to Python buffers relies on the GIL during input copies and writeback.
 #[pymodule(gil_used = true)]
-fn kuricrypt(module: &Bound<'_, PyModule>) -> PyResult<()> {
+fn tycrypto(module: &Bound<'_, PyModule>) -> PyResult<()> {
     module.add_function(wrap_pyfunction!(ige256_encrypt, module)?)?;
     module.add_function(wrap_pyfunction!(ige256_decrypt, module)?)?;
     module.add_function(wrap_pyfunction!(ctr256_encrypt, module)?)?;
