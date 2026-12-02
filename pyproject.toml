@@ -47,4 +47,4 @@ Community = "https://t.me/kurigram_chat"
 [tool.maturin]
 module-name = "tgcrypto"
 bindings = "pyo3"
-include = ["kuricrypt.pyi"]
+include = ["kuricrypt.pyi", "tgcrypto.pyi"]
